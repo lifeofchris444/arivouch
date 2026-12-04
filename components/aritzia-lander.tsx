@@ -59,7 +59,7 @@ const CATEGORIES = [
     icon: PUFFER_ICON,
   },
   {
-    t: "Holiday Party Dresses & Sets",
+    t: "Party Dresses & Sets",
     d: "Satin slip dresses, sequin minis, and matching sets from Babaton and Wilfred for every Christmas party on the calendar.",
     icon: DRESS_ICON,
   },
@@ -69,7 +69,7 @@ const CATEGORIES = [
     icon: SWEATER_ICON,
   },
   {
-    t: "Christmas Gifts & Stocking Stuffers",
+    t: "Gifts & Stocking Stuffers",
     d: "Knit beanies, scarves, TNA sweatsuits, and accessories that make easy, thoughtful gifts for everyone on your list.",
     icon: STOCKING_ICON,
   },
@@ -282,7 +282,7 @@ export default function AritziaRewardLander() {
           </h1>
           <p className="mt-6 text-lg md:text-xl max-w-xl mx-auto leading-relaxed text-pretty text-white/85">
             {
-              "Discover how shoppers are unlocking hidden Aritzia discounts this Christmas — on the Super Puff and winter outerwear, holiday party dresses, cozy knits, and stocking stuffers."
+              "Discover how shoppers are unlocking hidden Aritzia discounts this Christmas — on the Super Puff and winter outerwear, party dresses, cozy knits, and stocking stuffers."
             }
           </p>
           <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
@@ -348,7 +348,7 @@ export default function AritziaRewardLander() {
       <section style={{ backgroundColor: SECTION_TINT }}>
         <div className="mx-auto max-w-6xl px-6 py-16 md:py-20 text-center">
           <div className="text-sm font-semibold tracking-widest uppercase" style={{ color: EVERGREEN }}>
-            Holiday &amp; Christmas Style
+            Style This Holiday Season
           </div>
           <h2 className="mt-3 font-black tracking-tight text-3xl md:text-5xl text-balance">
             What You Can Do With Your Discount This Christmas

@@ -13,7 +13,7 @@ const SITE_URL = "https://www.aritziadiscounts.com"
 const SITE_NAME = "Aritzia Discounts"
 const TITLE = "The Aritzia Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden Aritzia discounts this Christmas — on the Super Puff and winter outerwear, holiday party dresses, cozy knits, and stocking stuffers. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden Aritzia discounts this Christmas — on the Super Puff and winter outerwear, party dresses, cozy knits, and stocking stuffers. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     "Aritzia Effortless Pant",
     "Aritzia Christmas deals",
     "Aritzia holiday sale",
-    "Aritzia holiday dresses",
+    "Aritzia party dresses",
     "Aritzia Christmas gifts",
     "Aritzia winter outerwear",
   ],
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1376,
         height: 768,
-        alt: "Christmas fashion flat-lay of a black quilted puffer jacket, a cream cable knit sweater, a black satin slip dress, wide-leg trousers, a knit beanie, a wrapped gift, evergreen sprigs, and gold ornaments on a Christmas red background",
+        alt: "Fashion flat-lay of a black quilted puffer jacket, a cream cable knit sweater, a black satin slip dress, wide-leg trousers, a knit beanie, a wrapped gift, evergreen sprigs, and gold ornaments on a Christmas red background",
       },
     ],
   },
